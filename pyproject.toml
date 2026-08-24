@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-sql-engine"
+version = "0.1.0"
+description = "A small educational SQL engine for querying CSV files."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+mini-sql = "mini_sql.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mini_sql*"]
